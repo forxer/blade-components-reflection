@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Abandoned! 
+
 # Blade Components Reflection
 
 Runtime reflection utilities for class-based Blade components. Given a component class, it reports the
